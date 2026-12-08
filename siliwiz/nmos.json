@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "app": "siliwiz",
+  "rects": [
+    {"x": 13.41, "y": 6.17, "height": 350, "width": 368, "layer": "p substrate"},
+    {"x": 98, "y": 141, "height": 108, "width": 191, "layer": "n diffusion"},
+    {"x": 320.41, "y": 310.17, "height": 43, "width": 52, "layer": "p tap"},
+    {"x": 181, "y": 82, "height": 202, "width": 26, "layer": "polysilicon"},
+    {"x": 329, "y": 320, "height": 22, "width": 26, "layer": "metal1 via"},
+    {"x": 120, "y": 180, "height": 28, "width": 28, "layer": "metal1 via"},
+    {"x": 239, "y": 180, "height": 28, "width": 28, "layer": "metal1 via"},
+    {"x": 186, "y": 94, "height": 26, "width": 16, "layer": "metal1 via"},
+    {"x": 316, "y": 307, "height": 46, "width": 52, "layer": "metal1", "label": "vss"},
+    {"x": 108, "y": 168, "height": 52, "width": 52, "layer": "metal1", "label": "vss"},
+    {"x": 227, "y": 168, "height": 52, "width": 52, "layer": "metal1", "label": "vdd"},
+    {"x": 171, "y": 85, "height": 45, "width": 46, "layer": "metal1", "label": "in"}
+  ],
+  "graph": {
+    "dcSweep": false,
+    "minInVoltage": 0,
+    "maxInVoltage": 5,
+    "pulseDelay": 0,
+    "riseTime": 50,
+    "signalNames": "in i(vdd)*-1000",
+    "tranTime": 60000000
+  }
+}
